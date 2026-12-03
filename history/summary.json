@@ -31,7 +31,7 @@
     "time": 379,
     "timeDay": 0,
     "timeWeek": 560,
-    "timeMonth": 375,
+    "timeMonth": 382,
     "timeYear": 379,
     "dailyMinutesDown": {
       "2026-09-19": 2
@@ -43,19 +43,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/sickappliance.com.ico",
     "slug": "appliance-doctor",
     "status": "down",
-    "uptime": "72.44%",
+    "uptime": "71.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "23.93%",
-    "uptimeYear": "72.44%",
+    "uptimeMonth": "20.14%",
+    "uptimeYear": "71.46%",
     "time": 309,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 306,
+    "timeMonth": 346,
     "timeYear": 309,
     "dailyMinutesDown": {
       "2026-09-14": 20,
-      "2026-12-02": 1218,
+      "2026-12-03": 1438,
+      "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -95,7 +96,7 @@
     "time": 420,
     "timeDay": 0,
     "timeWeek": 490,
-    "timeMonth": 375,
+    "timeMonth": 393,
     "timeYear": 420,
     "dailyMinutesDown": {}
   },
@@ -113,7 +114,7 @@
     "time": 398,
     "timeDay": 0,
     "timeWeek": 336,
-    "timeMonth": 278,
+    "timeMonth": 286,
     "timeYear": 398,
     "dailyMinutesDown": {
       "2026-09-21": 5
@@ -133,7 +134,7 @@
     "time": 471,
     "timeDay": 0,
     "timeWeek": 357,
-    "timeMonth": 294,
+    "timeMonth": 306,
     "timeYear": 471,
     "dailyMinutesDown": {
       "2026-09-21": 5
@@ -153,7 +154,7 @@
     "time": 380,
     "timeDay": 0,
     "timeWeek": 507,
-    "timeMonth": 376,
+    "timeMonth": 395,
     "timeYear": 380,
     "dailyMinutesDown": {
       "2026-09-21": 4
@@ -173,7 +174,7 @@
     "time": 1615,
     "timeDay": 0,
     "timeWeek": 541,
-    "timeMonth": 411,
+    "timeMonth": 429,
     "timeYear": 1615,
     "dailyMinutesDown": {
       "2026-10-02": 4,
@@ -198,7 +199,7 @@
     "time": 349,
     "timeDay": 0,
     "timeWeek": 359,
-    "timeMonth": 334,
+    "timeMonth": 340,
     "timeYear": 349,
     "dailyMinutesDown": {}
   },
@@ -216,7 +217,7 @@
     "time": 349,
     "timeDay": 0,
     "timeWeek": 448,
-    "timeMonth": 336,
+    "timeMonth": 351,
     "timeYear": 349,
     "dailyMinutesDown": {}
   },
@@ -234,7 +235,7 @@
     "time": 443,
     "timeDay": 0,
     "timeWeek": 592,
-    "timeMonth": 438,
+    "timeMonth": 458,
     "timeYear": 443,
     "dailyMinutesDown": {
       "2026-10-07": 15
@@ -254,7 +255,7 @@
     "time": 388,
     "timeDay": 0,
     "timeWeek": 411,
-    "timeMonth": 327,
+    "timeMonth": 343,
     "timeYear": 388,
     "dailyMinutesDown": {
       "2026-09-21": 10
@@ -274,7 +275,7 @@
     "time": 572,
     "timeDay": 0,
     "timeWeek": 428,
-    "timeMonth": 349,
+    "timeMonth": 360,
     "timeYear": 572,
     "dailyMinutesDown": {
       "2026-09-14": 20,
@@ -297,7 +298,7 @@
     "time": 349,
     "timeDay": 0,
     "timeWeek": 1611,
-    "timeMonth": 442,
+    "timeMonth": 459,
     "timeYear": 349,
     "dailyMinutesDown": {
       "2026-11-24": 6
@@ -317,7 +318,7 @@
     "time": 383,
     "timeDay": 0,
     "timeWeek": 391,
-    "timeMonth": 360,
+    "timeMonth": 377,
     "timeYear": 383,
     "dailyMinutesDown": {}
   },
@@ -335,7 +336,7 @@
     "time": 376,
     "timeDay": 0,
     "timeWeek": 300,
-    "timeMonth": 269,
+    "timeMonth": 265,
     "timeYear": 376,
     "dailyMinutesDown": {}
   },
@@ -345,15 +346,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/jenkintownendo.com.ico",
     "slug": "jenkintown-endo",
     "status": "up",
-    "uptime": "95.24%",
+    "uptime": "95.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "95.24%",
+    "uptimeYear": "95.30%",
     "time": 386,
     "timeDay": 0,
     "timeWeek": 1427,
-    "timeMonth": 390,
+    "timeMonth": 409,
     "timeYear": 386,
     "dailyMinutesDown": {
       "2026-09-14": 20,
@@ -378,7 +379,7 @@
     "time": 447,
     "timeDay": 0,
     "timeWeek": 527,
-    "timeMonth": 410,
+    "timeMonth": 421,
     "timeYear": 447,
     "dailyMinutesDown": {}
   },
@@ -396,7 +397,7 @@
     "time": 416,
     "timeDay": 0,
     "timeWeek": 320,
-    "timeMonth": 376,
+    "timeMonth": 382,
     "timeYear": 416,
     "dailyMinutesDown": {}
   },
@@ -414,7 +415,7 @@
     "time": 473,
     "timeDay": 0,
     "timeWeek": 1628,
-    "timeMonth": 548,
+    "timeMonth": 562,
     "timeYear": 473,
     "dailyMinutesDown": {}
   },
@@ -432,7 +433,7 @@
     "time": 298,
     "timeDay": 0,
     "timeWeek": 390,
-    "timeMonth": 305,
+    "timeMonth": 317,
     "timeYear": 298,
     "dailyMinutesDown": {}
   },
@@ -450,7 +451,7 @@
     "time": 326,
     "timeDay": 0,
     "timeWeek": 428,
-    "timeMonth": 333,
+    "timeMonth": 347,
     "timeYear": 326,
     "dailyMinutesDown": {}
   },
@@ -468,7 +469,7 @@
     "time": 403,
     "timeDay": 0,
     "timeWeek": 356,
-    "timeMonth": 331,
+    "timeMonth": 345,
     "timeYear": 403,
     "dailyMinutesDown": {
       "2026-09-24": 4
@@ -488,7 +489,7 @@
     "time": 532,
     "timeDay": 0,
     "timeWeek": 2252,
-    "timeMonth": 700,
+    "timeMonth": 728,
     "timeYear": 532,
     "dailyMinutesDown": {}
   },
@@ -506,7 +507,7 @@
     "time": 293,
     "timeDay": 0,
     "timeWeek": 398,
-    "timeMonth": 297,
+    "timeMonth": 310,
     "timeYear": 293,
     "dailyMinutesDown": {
       "2026-10-28": 5
@@ -526,7 +527,7 @@
     "time": 1370,
     "timeDay": 0,
     "timeWeek": 432,
-    "timeMonth": 354,
+    "timeMonth": 367,
     "timeYear": 1370,
     "dailyMinutesDown": {
       "2026-09-14": 18,
