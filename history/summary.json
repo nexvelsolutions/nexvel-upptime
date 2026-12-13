@@ -55,7 +55,7 @@
     "timeYear": 309,
     "dailyMinutesDown": {
       "2026-09-14": 20,
-      "2026-12-13": 892,
+      "2026-12-13": 897,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -418,19 +418,19 @@
     "url": "https://www.randykaplanlaw.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.randykaplanlaw.com.ico",
     "slug": "randy-kaplan",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.62%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 463,
-    "timeDay": 0,
-    "timeWeek": 383,
-    "timeMonth": 532,
-    "timeYear": 463,
+    "time": 461,
+    "timeDay": 231,
+    "timeWeek": 358,
+    "timeMonth": 514,
+    "timeYear": 461,
     "dailyMinutesDown": {
-      "2026-12-13": 0
+      "2026-12-13": 6
     }
   },
   {
