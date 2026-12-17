@@ -440,19 +440,19 @@
     "url": "https://www.stateroadsupply.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.stateroadsupply.com.ico",
     "slug": "state-road",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.78%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 532,
-    "timeDay": 782,
-    "timeWeek": 593,
-    "timeMonth": 736,
-    "timeYear": 532,
+    "time": 531,
+    "timeDay": 680,
+    "timeWeek": 569,
+    "timeMonth": 718,
+    "timeYear": 531,
     "dailyMinutesDown": {
-      "2026-12-17": 0
+      "2026-12-17": 3
     }
   },
   {
