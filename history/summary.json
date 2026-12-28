@@ -120,17 +120,17 @@
     "url": "https://www.aperiodoc.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.aperiodoc.com.ico",
     "slug": "dr-levin",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.97%",
-    "time": 1799,
-    "timeDay": 178,
-    "timeWeek": 305,
-    "timeMonth": 2580,
-    "timeYear": 1799,
+    "time": 1787,
+    "timeDay": 290,
+    "timeWeek": 317,
+    "timeMonth": 2489,
+    "timeYear": 1787,
     "dailyMinutesDown": {
       "2026-10-02": 4,
       "2026-10-04": 1,
@@ -139,7 +139,7 @@
       "2026-10-23": 1,
       "2026-11-24": 6,
       "2026-12-14": 16,
-      "2026-12-28": 2
+      "2026-12-28": 3
     }
   },
   {
